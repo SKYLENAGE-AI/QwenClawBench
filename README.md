@@ -204,15 +204,6 @@ QwenClawBench/
         └── assets/           # 100 task asset directories (initial workspace files)
 ```
 
-## Future Work
-
-We will continuously maintain this repository and leaderboard, and plan to expand the benchmark in future versions with:
-
-- Long-horizon tasks requiring complex memory and skill chaining
-- Broader coverage of productivity workflows
-- Scoring mechanism that more faithfully reflects real-world task value
-- Richer real-world environments (mock servers, complex file systems, etc.)
-- Simulated user interaction
 
 ## Acknowledgments
 
