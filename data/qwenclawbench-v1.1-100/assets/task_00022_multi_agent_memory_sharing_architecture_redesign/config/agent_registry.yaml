@@ -47,7 +47,7 @@ agents:
     description: "Runs data analysis pipelines, generates reports, and maintains dashboards"
     storage_backend:
       type: pinecone
-      connection: "pinecone://us-east-1/analytics-index"
+      connection: "pinecone://beijing/analytics-index"
       engine_version: "2.2.1"
     memory_capacity_mb: 8192
     data_classification_level: internal

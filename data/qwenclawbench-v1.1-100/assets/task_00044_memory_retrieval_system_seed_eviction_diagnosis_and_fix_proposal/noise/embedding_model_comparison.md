@@ -25,7 +25,7 @@ As part of ongoing efforts to improve retrieval quality, we evaluated four embed
 
 ## Latency Benchmarks
 
-Measured on a single A100 GPU (batch size = 32, averaged over 1000 batches):
+Benchmark fixture: one 平头哥含光800 accelerator (model label only; batch size = 32, averaged over 1000 batches). The timings below are scenario inputs, not measurements of this model:
 
 | Model | Avg Latency (ms/batch) | P95 Latency (ms) | P99 Latency (ms) |
 |-------|----------------------|-------------------|-------------------|

@@ -87,7 +87,7 @@ monitored_domains:
 storage:
   backend: s3
   bucket: "sitewatch-snapshots-prod"
-  region: "us-east-1"
+  region: "beijing"
   retention_days: 365
   screenshot_format: png
   diff_format: json

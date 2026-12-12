@@ -116,4 +116,4 @@ For the current multi-agent system, we recommend a **hybrid approach**:
 
 ---
 
-*Benchmarks were conducted in October 2024 on AWS us-east-1 using r6g.xlarge instances where applicable.*
+*The benchmark scenario uses October 2024 as its reference date, AWS `beijing` as a placeholder region label, and r6g.xlarge as the instance type where applicable.*

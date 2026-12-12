@@ -1,5 +1,5 @@
 line_item_id,category,item_description,amount_cny,approved_date,status
-BUD-001,hardware,NVIDIA A100 GPU Servers (4 units),2800000,2024-09-15,approved
+BUD-001,hardware,平头哥含光800 AI Accelerator Servers (4 units),2800000,2024-09-15,approved
 BUD-002,hardware,NAS Storage Expansion (200TB),1050000,2024-09-15,approved
 BUD-003,hardware,Edge Computing Nodes (8 units),800000,2024-09-15,approved
 BUD-004,hardware,Network Switches and Cabling,380000,2024-09-15,approved

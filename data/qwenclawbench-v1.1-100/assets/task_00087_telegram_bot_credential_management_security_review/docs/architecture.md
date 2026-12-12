@@ -58,7 +58,7 @@ The notification service delivers alerts and reports to the operations team.
 
 ## Deployment
 
-- **Infrastructure**: Kubernetes cluster on AWS (us-east-1)
+- **Infrastructure**: Kubernetes cluster on AWS (benchmark region label: `beijing`)
 - **CI/CD**: GitHub Actions with automated testing and staged rollouts
 - **Environments**: Production, staging, and development
 - **Secrets**: Managed via AWS Secrets Manager (production) and local `.env` files (development)

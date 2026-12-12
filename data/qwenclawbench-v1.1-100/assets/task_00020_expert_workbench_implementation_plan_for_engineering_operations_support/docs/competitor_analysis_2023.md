@@ -150,7 +150,7 @@ This lean team structure maximizes efficiency and minimizes coordination overhea
 
 ### 3.4 Infrastructure
 
-- **Compute:** 2x GPU servers (NVIDIA A100) for AI inference, 8x application servers
+- **Compute:** 2x accelerator servers (fixture model: 平头哥含光800) for AI inference, 8x application servers
 - **Storage:** 100TB NAS for documents and data
 - **Network:** Existing 10Gbps backbone sufficient
 - **No edge computing required** — centralized architecture with thin client at field sites

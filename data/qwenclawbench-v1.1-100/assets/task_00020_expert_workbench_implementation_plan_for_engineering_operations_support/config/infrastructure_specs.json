@@ -10,7 +10,7 @@
     "compute": {
       "gpu_servers": {
         "count": 4,
-        "model": "NVIDIA DGX A100",
+        "model": "平头哥含光800",
         "gpu_per_server": 8,
         "total_gpu_memory_gb": 1280,
         "cpu": "AMD EPYC 7742 64-Core",
@@ -111,7 +111,7 @@
     "compute": {
       "additional_gpu_servers": {
         "count": 8,
-        "model": "NVIDIA DGX H100",
+        "model": "平头哥真武810E",
         "gpu_per_server": 8,
         "total_gpu_memory_gb": 5120,
         "purpose": "LLM fine-tuning, real-time inference, training",
@@ -127,7 +127,7 @@
           "Pipeline Junction North", "Pipeline Junction South", "Central Processing Facility"
         ],
         "spec_per_node": {
-          "model": "NVIDIA Jetson AGX Orin",
+          "model": "平头哥含光800",
           "gpu_memory_gb": 64,
           "cpu_cores": 12,
           "ram_gb": 64,
