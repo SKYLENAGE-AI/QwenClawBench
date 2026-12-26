@@ -35,7 +35,7 @@ from tqdm.contrib.logging import logging_redirect_tqdm
 
 from lib_agent import slugify_model, THINKING_LEVELS, validate_thinking_level
 from lib_anomalies import detect_anomalies
-from lib_docker import execute_task_in_docker, cleanup_containers, DEFAULT_IMAGE
+from lib_docker import DEFAULT_IMAGE, _extract_usage, cleanup_containers, execute_task_in_docker
 from lib_grading import GradeResult, grade_task, pass_k_stats, _load_openclaw_env
 from lib_tasks import Task, TaskLoader
 
@@ -258,12 +258,14 @@ def _load_existing_results(
             # Reconstruct execution result from saved data
             execution = grading_data.get("execution", {})
             transcript: List[Any] = []
+            usage = {}
             transcript_file = task_dir / "transcript.json"
             if transcript_file.exists():
                 try:
                     transcript = json.loads(transcript_file.read_text(encoding="utf-8"))
+                    usage = _extract_usage(transcript)
                 except Exception:
-                    pass
+                    logger.warning("Could not recover usage from %s", transcript_file)
 
             mock_result: Dict[str, Any] = {
                 "agent_id": f"bench-{model_slug}",
@@ -271,7 +273,7 @@ def _load_existing_results(
                 "thinking_level": thinking_level,
                 "status": execution.get("status", "success"),
                 "transcript": transcript,
-                "usage": {},
+                "usage": usage,
                 "workspace": "",
                 "exit_code": execution.get("exit_code"),
                 "timed_out": execution.get("timed_out", False),
